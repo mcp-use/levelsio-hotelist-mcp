@@ -42,3 +42,10 @@ Thumbs.db
 *.swo
 *~
 
+# Local agent/workspace artifacts
+.agent/
+.claude/
+.cursor/
+
+# Unused starter assets
+public/fruits/
